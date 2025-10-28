@@ -7,11 +7,9 @@
 
 <p align="left"> <a href="https://twitter.com/kenneikennei2" target="blank"><img src="https://img.shields.io/twitter/follow/kenneikennei2?logo=twitter&style=for-the-badge" alt="kenneikennei2" /></a> </p>
 
-- 🔭 I’m currently working on [KenneiRomero.github.io](https://github.com/KenneiRomero/Proyectopython)
-
 - 🌱 I’m currently learning **github, python, java**
 
-- 📫 How to reach me **kennei.romero.10.4.colvia2021@gmail.com**
+- 📫 How to reach me **kenneisantiagor@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
