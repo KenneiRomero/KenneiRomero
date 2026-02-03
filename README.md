@@ -1,5 +1,4 @@
-<h1 align="center">Hi 👋, I'm Kennei Santiago Romero Becerra</h1>
-<h3 align="center">Hi, I'm Kennei Santiago Romero Becerra, I'm 19 years old, I come from Floridablanca and I belong to the U3 group in Campusland Bga. Basic knowledge of programming. I want to learn new things, earn money and go abroad.</h3>
+<h1 align="center">Hi 👋</h1>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=kenneiromero&label=Profile%20views&color=0e75b6&style=flat" alt="kenneiromero" /> </p>
 
