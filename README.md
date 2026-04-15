@@ -9,13 +9,24 @@
 - 📫 How to reach me **kenneisantiagor@gmail.com** or **kennei.romero.10.4.colvia2021@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/kenneikennei2" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="kenneikennei2" height="30" width="40" /></a>
-<a href="https://fb.com/estimado kennei romero" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="estimado kennei romero" height="30" width="40" /></a>
-<a href="https://instagram.com/kennei2" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="kennei2" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/kennei" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="kennei" height="30" width="40" /></a>
-<a href="https://discord.gg/kenn3i" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="kenn3i" height="30" width="40" /></a>
-</p>
+
+<div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
+  <a href="https://twitter.com/kenneikennei2" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" height="30" width="40"/>
+  </a>
+  <a href="https://fb.com/estimado kennei romero" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" height="30" width="40"/>
+  </a>
+  <a href="https://instagram.com/kennei2" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" height="30" width="40"/>
+  </a>
+  <a href="https://www.youtube.com/c/kennei" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" height="30" width="40"/>
+  </a>
+  <a href="https://discord.gg/kenn3i" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" height="30" width="40"/>
+  </a>
+</div>
 
 <h3 align="left">Languages and Tools:</h3>
 
