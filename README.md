@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋 I'm Kennei Romero</h1>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kenneiromero&label=Profile%20views&color=0e75b6&style=flat" />
+  <img src="1754198582678.jpg" alt="banner" />
 </p>
 
 <p align="center">
